@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Froggy Merge: Drop Puzzle</title>
+  <meta name="description" content="Official Privacy Policy for Froggy Merge: Drop Puzzle (com.froggymerge.droppuzzle) by Samvrti. Learn how local data, Google AdMob, and Google Play Games leaderboards are handled." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0f766e" />
+  <style>
+    :root {
+      --bg: #f6faf8;
+      --surface: #ffffff;
+      --surface-soft: #eef7f4;
+      --border: #d7e7e1;
+      --text: #102a24;
+      --text-muted: #4b6760;
+      --primary: #0f766e;
+      --primary-strong: #115e59;
+      --primary-soft: #ccfbf1;
+      --accent: #16a34a;
+      --warning-bg: #fffbeb;
+      --warning-border: #fde68a;
+      --warning-text: #854d0e;
+      --shadow: 0 10px 30px rgba(15, 118, 110, 0.07);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #081513;
+      --surface: #0f211e;
+      --surface-soft: #132b27;
+      --border: #1e3f39;
+      --text: #e6f4f1;
+      --text-muted: #98bab2;
+      --primary: #2dd4bf;
+      --primary-strong: #5eead4;
+      --primary-soft: rgba(45, 212, 191, 0.14);
+      --accent: #4ade80;
+      --warning-bg: rgba(245, 158, 11, 0.12);
+      --warning-border: rgba(245, 158, 11, 0.35);
+      --warning-text: #fde68a;
+      --shadow: 0 14px 36px rgba(0, 0, 0, 0.38);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background:
+        radial-gradient(circle at top right, rgba(20, 184, 166, 0.12), transparent 36%),
+        radial-gradient(circle at top left, rgba(22, 163, 74, 0.08), transparent 32%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.18s ease;
+    }
+
+    a:hover {
+      color: var(--primary-strong);
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.88em;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 0.15em 0.42em;
+      border-radius: 6px;
+      color: var(--text);
+    }
+
+    /* Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--surface) 84%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #0f766e, #16a34a);
+      display: grid;
+      place-items: center;
+      color: #ffffff;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(15, 118, 110, 0.28);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .btn-ghost {
+      appearance: none;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.45rem 0.85rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      max-width: 1120px;
+      margin: 2rem auto 1.75rem;
+      padding: 0 1.25rem;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 2.25rem 2rem;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: linear-gradient(90deg, #0f766e, #16a34a, #2dd4bf);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      margin: 0 0 0.65rem;
+      font-size: clamp(1.85rem, 3.6vw, 2.55rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 1.4rem;
+      max-width: 72ch;
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.84rem;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.38rem 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .meta-pill strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Highlights Grid */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.9rem;
+    }
+
+    .summary-item {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1rem;
+    }
+
+    .summary-item .label {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.3rem;
+    }
+
+    .summary-item p {
+      margin: 0;
+      font-size: 0.83rem;
+      line-height: 1.5;
+      color: var(--text-muted);
+    }
+
+    /* Main Layout */
+    .layout {
+      max-width: 1120px;
+      margin: 0 auto 4rem;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 1.75rem;
+      align-items: start;
+    }
+
+    /* Sidebar TOC */
+    .toc {
+      position: sticky;
+      top: 5.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      box-shadow: var(--shadow);
+    }
+
+    .toc-title {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin: 0 0 0.8rem;
+    }
+
+    .toc ol {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .toc a {
+      display: block;
+      padding: 0.42rem 0.65rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .toc a:hover,
+    .toc a:focus-visible {
+      background: var(--surface-soft);
+      color: var(--primary);
+    }
+
+    /* Content Card */
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    section.policy-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem 1.9rem;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 5.25rem;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.84rem;
+      font-weight: 800;
+      margin-right: 0.6rem;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      margin: 0 0 1rem;
+      font-size: 1.28rem;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      margin: 1.35rem 0 0.5rem;
+      font-size: 1.02rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 0.9rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0.4rem 0 1rem;
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.48rem;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Callout boxes */
+    .callout {
+      margin-top: 1rem;
+      padding: 1rem 1.15rem;
+      border-radius: var(--radius-sm);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      font-size: 0.94rem;
+    }
+
+    .callout.warn {
+      background: var(--warning-bg);
+      border-color: var(--warning-border);
+      border-left-color: #d97706;
+      color: var(--warning-text);
+    }
+
+    /* Data Safety Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 1rem 0 0.5rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      min-width: 580px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-soft);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      white-space: nowrap;
+    }
+
+    .badge.neutral {
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    /* Contact Box */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.9rem;
+      margin-top: 1rem;
+    }
+
+    .contact-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.15rem;
+    }
+
+    .contact-card .k {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-card .v {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    /* Footer */
+    footer {
+      max-width: 1120px;
+      margin: 0 auto 2.5rem;
+      padding: 1.5rem 1.25rem 0;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .layout {
+        grid-template-columns: 1fr;
+      }
+      .toc {
+        position: static;
+      }
+      .toc ol {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero-card {
+        padding: 1.5rem 1.25rem;
+      }
+      section.policy-section {
+        padding: 1.35rem 1.2rem;
+      }
+      .summary-grid,
+      .contact-grid,
+      .toc ol {
+        grid-template-columns: 1fr;
+      }
+      .topbar-actions .hide-sm {
+        display: none;
+      }
+    }
+
+    @media print {
+      .topbar, .toc {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+      .layout {
+        display: block;
+      }
+      .hero-card, section.policy-section {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <!-- Minimal geometric frog/merge tile icon -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="8" height="8" rx="2"></rect>
+            <rect x="13" y="3" width="8" height="8" rx="2"></rect>
+            <rect x="8" y="13" width="8" height="8" rx="2"></rect>
+          </svg>
+        </span>
+        <span>Froggy Merge: Drop Puzzle</span>
+      </a>
+      <div class="topbar-actions">
+        <button type="button" class="btn-ghost" id="themeToggle" aria-label="Toggle dark or light theme">
+          <span id="themeLabel">Dark Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero" id="top">
+    <div class="hero-card">
+      <div class="eyebrow">Official Privacy Policy</div>
+      <h1>Privacy Policy</h1>
+      <p class="hero-subtitle">
+        This Privacy Policy explains how <strong>Samvrti</strong> (“we”, “our”, “us”) handles information when you play <strong>Froggy Merge: Drop Puzzle</strong> (“the Game”), a casual number merge puzzle game for Android built with the Godot Engine. We designed the Game to keep data handling minimal, transparent, and respectful of your privacy.
+      </p>
+
+      <div class="meta-pills">
+        <span class="meta-pill"><strong>Developer:</strong> Samvrti</span>
+        <span class="meta-pill"><strong>Package ID:</strong> <code>com.froggymerge.droppuzzle</code></span>
+        <span class="meta-pill"><strong>Effective Date:</strong> December 12, 2026</span>
+        <span class="meta-pill"><strong>Last Updated:</strong> December 12, 2026</span>
+      </div>
+
+      <!-- Privacy at a Glance -->
+      <div class="summary-grid" aria-label="Privacy at a glance">
+        <div class="summary-item">
+          <div class="label">No Account Required</div>
+          <p>We do not require registration, collect emails, or run custom backend servers.</p>
+        </div>
+        <div class="summary-item">
+          <div class="label">No Sensitive Permissions</div>
+          <p>No access to GPS location, camera, microphone, contacts, SMS, or personal files.</p>
+        </div>
+        <div class="summary-item">
+          <div class="label">Trusted Google SDKs Only</div>
+          <p>Only Google AdMob (ads) and optional Google Play Games Services (leaderboards).</p>
+        </div>
+        <div class="summary-item">
+          <div class="label">Encrypted in Transit</div>
+          <p>All network communication by Google SDKs uses industry-standard HTTPS/TLS encryption.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content & Table of Contents -->
+  <div class="layout">
+    <nav class="toc" aria-label="Table of contents">
+      <p class="toc-title">On This Page</p>
+      <ol>
+        <li><a href="#local-data">1. Local Game Data</a></li>
+        <li><a href="#third-party">2. Third-Party Services</a></li>
+        <li><a href="#data-safety">3. Data Safety Summary</a></li>
+        <li><a href="#permissions">4. Device Permissions</a></li>
+        <li><a href="#security">5. Data Security</a></li>
+        <li><a href="#retention-deletion">6. Retention &amp; Deletion</a></li>
+        <li><a href="#privacy-rights">7. Consent &amp; Your Rights</a></li>
+        <li><a href="#children">8. Children’s Privacy</a></li>
+        <li><a href="#changes">9. Policy Updates</a></li>
+        <li><a href="#contact">10. Contact Us</a></li>
+      </ol>
+    </nav>
+
+    <main class="content">
+      <!-- Section 1 -->
+      <section class="policy-section" id="local-data">
+        <h2><span class="section-num">1</span>Information Stored Locally on Your Device</h2>
+        <p>
+          <strong>Froggy Merge: Drop Puzzle</strong> does not ask you to create an account, does not collect your name, email address, or phone number, and does not operate custom developer servers.
+        </p>
+        <p>
+          Gameplay progress—such as your high score, current merge session, unlocked items, and audio or gameplay preferences—is saved strictly locally inside Android’s private app storage on your device using the Godot Engine. This local save data never leaves your device to any server owned by us.
+        </p>
+        <div class="callout">
+          <strong>Built with Godot Engine:</strong> The Godot Engine runtime itself does not collect or transmit personal user telemetry.
+        </div>
+      </section>
+
+      <!-- Section 2 -->
+      <section class="policy-section" id="third-party">
+        <h2><span class="section-num">2</span>Third-Party Services &amp; Data Processing</h2>
+        <p>
+          To keep the Game free to play and provide an online high-score leaderboard, the Game integrates only two official Google services. These third-party SDKs may automatically collect and process certain device and usage data independently under Google’s Privacy Policy:
+        </p>
+
+        <h3>A. Google AdMob &amp; Google User Messaging Platform (UMP)</h3>
+        <p>
+          The Game uses <strong>Google AdMob</strong> to display advertisements (such as rewarded, banner, or interstitial ads) and Google’s <strong>User Messaging Platform (UMP)</strong> to manage regional ad consent. To deliver, cap, measure ads, and prevent ad fraud, the Google Mobile Ads SDK may automatically collect and share:
+        </p>
+        <ul>
+          <li><strong>Device &amp; Account Identifiers:</strong> Android Advertising ID (<code>AD_ID</code>) and App Set ID.</li>
+          <li><strong>Approximate Location:</strong> General region or country inferred from your IP address (never precise GPS coordinates).</li>
+          <li><strong>App Activity &amp; Interactions:</strong> App launches, ad impressions, taps, and rewarded video completion events.</li>
+          <li><strong>App Info &amp; Diagnostics:</strong> Crash logs, launch time, performance metrics, and energy/hang diagnostics.</li>
+        </ul>
+        <p>
+          Learn more about how Google handles ad data:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> ·
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from apps that use its services</a>.
+        </p>
+
+        <h3>B. Google Play Games Services (Leaderboards)</h3>
+        <p>
+          If you choose to sign in with <strong>Google Play Games</strong>, the Game submits your high score to the online leaderboard hosted by Google Play Games Services. Google may associate your score with your Play Games gamer profile (such as your Gamer ID, display name, and avatar) so your rank can be displayed on the leaderboard.
+        </p>
+        <p>
+          Signing in to Google Play Games is optional—you can enjoy the core merge game offline or without signing in. Play Games data is governed by the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and
+          <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a>.
+        </p>
+      </section>
+
+      <!-- Section 3 -->
+      <section class="policy-section" id="data-safety">
+        <h2><span class="section-num">3</span>Google Play Data Safety Summary</h2>
+        <p>
+          In accordance with Google Play’s Data Safety standards, the table below summarizes all data categories handled by our integrated Google SDKs. <strong>Samvrti does not directly collect, store, or sell any personal data.</strong>
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Processed By</th>
+                <th>Purpose</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Approximate Location</strong><br><small>(IP-derived region only)</small></td>
+                <td>Google AdMob SDK</td>
+                <td>Advertising, regional consent, analytics, fraud prevention</td>
+                <td><span class="badge">Collected &amp; Shared</span></td>
+              </tr>
+              <tr>
+                <td><strong>App Activity</strong><br><small>(App &amp; ad interactions)</small></td>
+                <td>Google AdMob SDK</td>
+                <td>Ad delivery, measurement, frequency capping, analytics</td>
+                <td><span class="badge">Collected &amp; Shared</span></td>
+              </tr>
+              <tr>
+                <td><strong>App Info &amp; Performance</strong><br><small>(Diagnostics &amp; crash logs)</small></td>
+                <td>Google AdMob SDK</td>
+                <td>SDK stability, diagnostics, fraud prevention</td>
+                <td><span class="badge">Collected &amp; Shared</span></td>
+              </tr>
+              <tr>
+                <td><strong>Device or Other IDs</strong><br><small>(Advertising ID, App Set ID)</small></td>
+                <td>Google AdMob SDK</td>
+                <td>Advertising, attribution, consent signaling</td>
+                <td><span class="badge">Collected &amp; Shared</span></td>
+              </tr>
+              <tr>
+                <td><strong>Play Games Profile &amp; Scores</strong><br><small>(Gamer ID, display name, high score)</small></td>
+                <td>Google Play Games Services</td>
+                <td>App functionality (online leaderboards)</td>
+                <td><span class="badge neutral">Optional (Sign-in only)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 4 -->
+      <section class="policy-section" id="permissions">
+        <h2><span class="section-num">4</span>Device Permissions</h2>
+        <p>
+          The Game requests <strong>no sensitive or runtime Android permissions</strong>. Specifically, the Game does <strong>not</strong> request or access:
+        </p>
+        <ul>
+          <li>Precise or background GPS location</li>
+          <li>Camera or microphone</li>
+          <li>Contacts, calendar, SMS, or call logs</li>
+          <li>Photos, media, or external file storage</li>
+        </ul>
+        <p>
+          Only standard, non-intrusive manifest capabilities required by Android and Google SDKs are declared:
+        </p>
+        <ul>
+          <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code> — to load ads via AdMob and sync scores with Google Play Games Leaderboard when online.</li>
+          <li><code>com.google.android.gms.permission.AD_ID</code> — required by Google Play Services / Google Mobile Ads SDK for ad delivery, measurement, and privacy opt-out compliance on Android 13+.</li>
+        </ul>
+      </section>
+
+      <!-- Section 5 -->
+      <section class="policy-section" id="security">
+        <h2><span class="section-num">5</span>Data Security &amp; Handling</h2>
+        <p>
+          We take reasonable technical and organizational measures to protect your information:
+        </p>
+        <ul>
+          <li><strong>Encryption in Transit:</strong> All network requests made by Google AdMob, Google UMP, and Google Play Games Services are transmitted over encrypted <strong>HTTPS / TLS</strong> connections.</li>
+          <li><strong>Data Minimization:</strong> Because we do not operate custom servers or collect personal profiles, there is no developer-hosted user database that could be exposed.</li>
+          <li><strong>Sandboxed Local Storage:</strong> Local game progress is stored within Android’s standard application sandbox.</li>
+        </ul>
+      </section>
+
+      <!-- Section 6 -->
+      <section class="policy-section" id="retention-deletion">
+        <h2><span class="section-num">6</span>Data Retention &amp; Deletion</h2>
+        <p>
+          Because the Game does not offer or create custom developer accounts, we retain no personal user data on our own servers. You remain in full control of all local and third-party game data:
+        </p>
+        <ul>
+          <li><strong>Delete Local Game Data:</strong> Uninstall the Game from your Android device, or go to <em>Android Settings → Apps → Froggy Merge: Drop Puzzle → Storage → Clear data</em>. This permanently deletes all locally stored scores and settings.</li>
+          <li><strong>Delete Google Play Games Leaderboard Data:</strong> Open the <em>Google Play Games</em> app on your device → tap <em>Profile / Settings → Your data → Delete Play Games account &amp; data</em>, where you can delete data for this individual game or your entire Play Games profile. Learn more in <a href="https://support.google.com/googleplay/answer/9130646" target="_blank" rel="noopener noreferrer">Google Play Games Help</a>.</li>
+          <li><strong>Reset or Delete Advertising ID:</strong> Go to <em>Android Settings → Google → Ads</em> (or <em>Settings → Privacy → Ads</em>) to reset your Advertising ID or delete it completely.</li>
+        </ul>
+        <div class="callout">
+          <strong>Need deletion assistance?</strong> If you have questions or need help regarding data deletion, email us at <a href="mailto:contact@samvrti.xyz">contact@samvrti.xyz</a> and we will respond promptly.
+        </div>
+      </section>
+
+      <!-- Section 7 -->
+      <section class="policy-section" id="privacy-rights">
+        <h2><span class="section-num">7</span>Consent &amp; Your Regional Privacy Rights</h2>
+        <p>
+          Depending on where you live, you may have specific rights regarding your personal information (such as access, correction, deletion, objection, or opting out of personalized advertising):
+        </p>
+        <ul>
+          <li><strong>EEA, UK &amp; Switzerland (GDPR / UK GDPR):</strong> Before requesting ads in regions where required, the Game displays a Google-certified Consent Management dialog (Google UMP) allowing you to consent to or manage personalized vs. non-personalized ads. You may change your ad privacy preferences at any time via your device’s ad settings or in-app privacy options (where available).</li>
+          <li><strong>United States (CCPA / CPRA &amp; State Privacy Laws):</strong> We do not sell your personal information for money. To opt out of personalized or cross-context behavioral advertising served by Google AdMob, delete or limit your Android Advertising ID in your device settings.</li>
+          <li><strong>India (DPDP Act) &amp; Other Jurisdictions:</strong> You may exercise your right to withdraw consent, review how your data is processed, or request grievance assistance by contacting us using the details in Section 10.</li>
+        </ul>
+      </section>
+
+      <!-- Section 8 -->
+      <section class="policy-section" id="children">
+        <h2><span class="section-num">8</span>Children’s Privacy</h2>
+        <p>
+          <strong>Froggy Merge: Drop Puzzle</strong> is intended for a general audience and is not directed to children under the age of 13 (or the applicable age of digital consent in your country, such as 16 in certain EEA member states).
+        </p>
+        <p>
+          We do not knowingly collect personal information from children. If you are a parent or legal guardian and believe that a child has provided personal information or that data was processed inappropriately while using the Game, please contact us immediately at <a href="mailto:contact@samvrti.xyz">contact@samvrti.xyz</a> so we can investigate and take appropriate action.
+        </p>
+      </section>
+
+      <!-- Section 9 -->
+      <section class="policy-section" id="changes">
+        <h2><span class="section-num">9</span>Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect updates to the Game, third-party SDKs (such as Google AdMob or Play Games Services), or applicable privacy laws. Any changes will be posted on this page with an updated “Last Updated” date at the top. Continued use of the Game after updates take effect indicates your acknowledgement of the revised policy.
+        </p>
+      </section>
+
+      <!-- Section 10 -->
+      <section class="policy-section" id="contact">
+        <h2><span class="section-num">10</span>Contact Us</h2>
+        <p>
+          If you have any questions, privacy requests, or concerns regarding this Privacy Policy or <strong>Froggy Merge: Drop Puzzle</strong>, please contact the developer directly:
+        </p>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="k">Developer / Publisher</div>
+            <div class="v">Samvrti</div>
+          </div>
+          <div class="contact-card">
+            <div class="k">Privacy Contact Email</div>
+            <div class="v"><a href="mailto:contact@samvrti.xyz">contact@samvrti.xyz</a></div>
+          </div>
+          <div class="contact-card">
+            <div class="k">Application Name</div>
+            <div class="v">Froggy Merge: Drop Puzzle</div>
+          </div>
+          <div class="contact-card">
+            <div class="k">Android Package ID</div>
+            <div class="v"><code>com.froggymerge.droppuzzle</code></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <span>&copy; 2026 Samvrti · Froggy Merge: Drop Puzzle (<code>com.froggymerge.droppuzzle</code>). All rights reserved.</span>
+    <span><a href="#top">Back to top &uarr;</a></span>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("themeToggle");
+      const label = document.getElementById("themeLabel");
+
+      const saved = localStorage.getItem("fm-legal-theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const initial = saved || (prefersDark ? "dark" : "light");
+
+      function applyTheme(theme) {
+        root.setAttribute("data-theme", theme);
+        label.textContent = theme === "dark" ? "Light Mode" : "Dark Mode";
+      }
+
+      applyTheme(initial);
+
+      btn.addEventListener("click", function () {
+        const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        localStorage.setItem("fm-legal-theme", next);
+        applyTheme(next);
+      });
+    })();
+  </script>
+</body>
+</html>
